@@ -2,10 +2,13 @@ esphome:
   name: me007ys-esp32c3
   friendly_name: ME007YS Example ESP32-C3
 
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+
 external_components:
-  - source:
-      type: local
-      path: ./external_components
+  - source: github://jcamm3/esphome-me007ys-sensor@main
     components: [me007ys]
 
 logger:

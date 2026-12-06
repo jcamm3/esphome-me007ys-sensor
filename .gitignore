@@ -1,12 +1,8 @@
-# ESPHome / PlatformIO / build artifacts
+# ESPHome build output and secrets
+secrets.yaml
 .esphome/
-.pio/
-build/
-.pnp.cjs
+.pioenvs/
+.piolibdeps/
 __pycache__/
 *.pyc
-*.pyo
-*.DS_Store
-*.swp
-.env
-secrets.yaml
+.DS_Store
